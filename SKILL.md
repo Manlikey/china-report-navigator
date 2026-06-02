@@ -57,9 +57,9 @@ Default end-to-end research pack:
 
 ```bash
 python scripts/robo_report_helper.py research \
-  --objective "海王星辰经营洞察，重点看药店经营、会员运营、O2O和竞品指标" \
-  --companies "海王星辰,老百姓,益丰药房,大参林,一心堂" \
-  --industry "医药零售,连锁药房,药店,处方外流,慢病管理" \
+  --objective "动力电池公司经营对比，重点看收入增长、毛利率、产能利用率、海外业务、现金流和估值" \
+  --companies "宁德时代,比亚迪,亿纬锂能,国轩高科" \
+  --industry "动力电池,新能源车,储能,锂电池,电池材料" \
   --mode standard \
   --style memo \
   --out-dir reports/report_pack
@@ -83,9 +83,9 @@ Generate only search queries when the user wants to inspect the search plan:
 
 ```bash
 python scripts/robo_report_helper.py queries \
-  --objective "海王星辰经营洞察，重点看药店经营、会员运营、O2O和竞品指标" \
-  --companies "海王星辰,老百姓,益丰药房,大参林,一心堂" \
-  --industry "医药零售,连锁药房,药店,处方外流,慢病管理"
+  --objective "动力电池公司经营对比，重点看收入增长、毛利率、产能利用率、海外业务、现金流和估值" \
+  --companies "宁德时代,比亚迪,亿纬锂能,国轩高科" \
+  --industry "动力电池,新能源车,储能,锂电池,电池材料"
 ```
 
 Score candidate reports exported or collected from another portal:
@@ -128,6 +128,7 @@ Infer the best profile from the objective:
 - `industry-competition`: competitive landscape, market concentration, store network, expansion, same-store growth, profit model.
 - `ai-healthcare-retail`: AI, digital pharmacy, IT systems, prescription review, medical consultation, operating efficiency.
 - `silver-economy`: ageing population, chronic disease, elder healthcare demand, health management, home care, insurance/payment.
+- `new-energy-operations`: battery, new-energy vehicle, energy storage, capacity, utilization, shipments, overseas business, gross margin, capex, cash flow, valuation.
 
 If multiple profiles apply, use the closest base profile and add the user's specific terms through `--objective`.
 

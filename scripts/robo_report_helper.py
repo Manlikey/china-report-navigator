@@ -34,7 +34,7 @@ MODE_LIMITS = {
 
 DEFAULT_PEERS = [
     "老百姓", "益丰药房", "大参林", "一心堂", "健之佳", "漱玉平民",
-    "国大药房", "华润医药零售", "海王星辰",
+    "国大药房", "华润医药零售",
 ]
 
 
@@ -60,6 +60,12 @@ PROFILE_KEYWORDS = {
     "silver-economy": [
         "银发", "老龄", "老年", "慢病", "养老", "康养", "健康管理", "护理",
         "医疗服务", "消费", "长期护理", "适老", "保健", "处方药",
+    ],
+    "new-energy-operations": [
+        "动力电池", "新能源车", "储能", "锂电池", "电池材料", "产能",
+        "产能利用率", "装机量", "出货量", "海外", "海外业务", "毛利率",
+        "净利率", "资本开支", "现金流", "收入", "利润", "碳酸锂",
+        "宁德时代", "比亚迪", "亿纬锂能", "国轩高科",
     ],
 }
 
@@ -216,7 +222,7 @@ def score_candidate(candidate: Candidate, objective: str, profile: str) -> Candi
     if re.search(r"202[4-9]|203\d", text):
         score += 10
         reasons.append("recent date signal")
-    if any(peer in text for peer in ["老百姓", "益丰", "大参林", "一心堂", "海王", "健之佳", "漱玉"]):
+    if any(peer in text for peer in ["老百姓", "益丰", "大参林", "一心堂", "健之佳", "漱玉", "宁德", "比亚迪", "亿纬", "国轩"]):
         score += 5
         reasons.append("peer/company comparable")
 
@@ -970,8 +976,8 @@ def render_pack_summary(objective: str, mode: str, reports: list[dict], analyst_
 
 def render_research_memo(objective: str, reports: list[dict], analyst_rows: list[dict], metric_rows: list[dict], evidence: dict | None) -> str:
     company_gaps = []
-    if "海王星辰" in objective and not any("海王星辰" in report.get("covered_companies", []) for report in reports):
-        company_gaps.append("海王星辰作为非上市/资料稀疏主体，公开财务指标覆盖不足；应优先使用行业研报、上市可比公司和海王星辰名称检索结果补证据。")
+    if any(term in objective for term in ["非上市", "未上市", "可比公司"]) and not reports:
+        company_gaps.append("目标公司如为非上市或资料稀疏主体，应优先使用行业研报、上市可比公司、官网资料和目标公司名称检索结果补证据。")
     lines = [
         "# Research Memo",
         "",
@@ -1125,7 +1131,7 @@ def cmd_extract(args: argparse.Namespace) -> None:
 def objective_default_companies(objective: str, supplied: str) -> str:
     if supplied:
         return supplied
-    if any(term in objective for term in ["海王", "药店", "药房", "医药零售", "连锁药"]):
+    if any(term in objective for term in ["药店", "药房", "医药零售", "连锁药"]):
         return ",".join(DEFAULT_PEERS)
     return ""
 

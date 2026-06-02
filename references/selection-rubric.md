@@ -17,6 +17,16 @@ Score out of 100:
 
 Retrieve first when score is 70+. Consider 55-69 only if the topic is rare. Skip below 55 unless the user asks for exhaustive retrieval.
 
+## Source Trust Tiers / 材料可信度分层
+
+Keep source types separate when building the evidence pack:
+
+- Tier 1: official and highly authoritative sources, including company announcements, annual reports, prospectuses, exchange filings, regulator releases, company IR materials, and recognized statistical sources.
+- Tier 2: sell-side and institutional research, including broker reports, industry deep dives, company comments, target prices, valuation methods, and analyst forecasts.
+- Tier 3: supporting sources, including news articles, media summaries, third-party report aggregators, general webpages, and forum discussions.
+
+Use Tier 1 sources to confirm facts. Use Tier 2 sources to understand institutional views, valuation frameworks, business mechanisms, and peer comparisons. Use Tier 3 sources only as supporting leads unless the user explicitly asks for broad media scanning.
+
 ## Report Types by Use Case / 不同场景优先报告类型
 
 For company operating insight:
@@ -43,7 +53,7 @@ For user/member operations:
 
 For China pharmacy retail:
 
-- Search these competitors: 老百姓, 益丰药房, 大参林, 一心堂, 健之佳, 漱玉平民, 海王星辰.
+- Search these competitors: 老百姓, 益丰药房, 大参林, 一心堂, 健之佳, 漱玉平民, 国大药房, 华润医药零售.
 - Search these topics: 医药零售, 连锁药房, 药店, 处方外流, 门诊统筹, 医保统筹, O2O, 即时零售, 慢病管理, DTP药房, 会员运营, 银发经济.
 
 ## Red Flags / 降权信号
