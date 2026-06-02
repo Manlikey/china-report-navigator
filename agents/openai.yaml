@@ -1,0 +1,6 @@
+interface:
+  display_name: "China Report Navigator"
+  short_description: "Build Chinese report packs"
+  default_prompt: "Use $china-report-navigator to build a Chinese research report pack for my objective: generate queries, retrieve PDFs, summarize company and industry coverage, extract financial and operating evidence, and create an editable Word memo."
+policy:
+  allow_implicit_invocation: true
