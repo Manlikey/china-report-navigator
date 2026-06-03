@@ -1,8 +1,8 @@
 # China Report Navigator / 中国研报导航
 
-让 Codex 和 Claude 不只给你一段泛泛的回答，而是带你走到中文研报、国内券商观点和可复核证据面前。
+让 Codex 和 Claude 不只给你一段泛泛的回答，而是带你走到中文研报、券商研报、国内券商观点和可复核证据面前。
 
-China Report Navigator 是一个面向 Codex / Claude Code 的中文研报工作流 skill。它的目标不是“多搜几个网页”，也不是“下载一堆 PDF 就结束”，而是把一个真实研究问题转化成一套可以继续分析、复核和交付的研报资料包。
+China Report Navigator 是一个面向 Codex / Claude Code 的中文研报工作流 skill。它适合搜索、下载、索引和分析中国券商研报、A 股研报、港股研报、行业深度、公司点评、目标价、估值、盈利预测、财务指标和经营指标。它的目标不是“多搜几个网页”，也不是“下载一堆 PDF 就结束”，而是把一个真实研究问题转化成一套可以继续分析、复核和交付的研报资料包。
 
 你最终拿到的不是一段聊天答案，而是一组更接近实际研究工作的产物：
 
@@ -11,6 +11,18 @@ China Report Navigator 是一个面向 Codex / Claude Code 的中文研报工作
 - 哪些报告包含营收、利润、毛利率、费用率、现金流、门店数、产能、销量等经营指标；
 - 哪些报告可以直接下载，哪些需要打开详情页手动获取；
 - 哪些证据可以继续写进 Word memo、投资备忘录、竞品分析或行业研究底稿。
+
+## 你可以用这些词找到它
+
+如果你在 Codex、Claude、skills finder 或 GitHub 里搜索这些需求，这个 skill 就是为这些场景准备的：
+
+- 中文研报、券商研报、国内券商观点、研究报告下载、研报搜索、研报资料包
+- A股研报、港股研报、中国公司研究、行业研究、市场研究、投资研究
+- 目标价、评级、估值、盈利预测、财务指标、经营指标、现金流、毛利率
+- 竞品分析、同行比较、可比公司、公司深度、行业深度、年报点评、一季报点评
+- Chinese research reports, China broker research, sell-side reports, A-share research, HK stock research
+- target price, valuation, profit forecast, financial metrics, operating metrics, competitor benchmarking
+- PDF report download, research evidence pack, editable Word memo, investment memo, strategy memo
 
 ## 为什么需要它？
 

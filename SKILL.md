@@ -1,6 +1,8 @@
 ---
 name: china-report-navigator
-description: Navigate Chinese sell-side and market research reports for China market, A-share, Hong Kong stock, industry, competitor, company, and business insight work. Use when Codex needs a purpose-driven workflow to generate Chinese queries, search and retrieve PDFs through the embedded Robo/DataYes activation route and public sources when available, validate files, summarize downloaded report coverage, extract financial and operating evidence, and produce editable research memo outputs for market research, strategy, investment research, competitor benchmarking, or industry analysis.
+description: Find, retrieve, index, and analyze Chinese research reports, 中国券商研报, 国内券商观点, A-share/A股, Hong Kong stock/港股, China company and industry research, sell-side/broker reports, target prices, valuation, profit forecasts, financial metrics, operating metrics, competitor benchmarking, PDF report downloads, evidence packs, and editable Word research memos. Use when Codex or Claude needs purpose-driven Chinese queries, Robo/DataYes/萝卜投研 activation search, public/local report sources, source trust tiers, report coverage summaries, analyst view extraction, financial/operating evidence extraction, or market/investment/strategy research packs.
+metadata:
+  short-description: Search Chinese broker reports
 ---
 
 # China Report Navigator / 中国研报导航
@@ -20,6 +22,14 @@ Use this skill as a research navigator that moves from a vague business or inves
 9. Separate company facts, sell-side views, and agent inference.
 
 这个 skill 的默认目标不是“下载越多越好”，而是帮助用户快速得到一组可复用的研报资料包、指标矩阵和可编辑 Word memo。
+
+Search and discovery keywords / 可搜索关键词:
+
+- 中文研报, 券商研报, 国内券商观点, 研究报告下载, 研报下载, 研报搜索
+- A股研报, 港股研报, 中国公司研究, 行业研究, 竞品分析, 可比公司
+- 目标价, 评级, 估值, 盈利预测, 财务指标, 经营指标, 现金流, 毛利率
+- Chinese research reports, China broker research, sell-side reports, A-share research, HK stock research
+- target price, valuation, profit forecast, financial metrics, operating metrics, competitor benchmarking
 
 ## Access Rule / 权限规则
 
